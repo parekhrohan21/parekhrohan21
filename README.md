@@ -1,4 +1,15 @@
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=parekhrohan21&mode=light" />
+    <img src="https://www.gitskins.com/api/section/metro-map?username=parekhrohan21&mode=dark" width="100%" alt="Rohan Parekh's repositories as a live metro map: every line is a language, every stop a project" />
+  </picture>
+  <br />
+  <sub><i>Every line is a language I write; every stop is one of my projects.</i></sub>
+</div>
+
+<br />
+
+<div align="center">
 
 <h1>Rohan Parekh</h1>
 
@@ -23,6 +34,13 @@
 
 ### About Me
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=parekhrohan21&mode=light" />
+    <img src="https://www.gitskins.com/api/section/metro-about?username=parekhrohan21&mode=dark" width="100%" alt="About Rohan Parekh: London, BSc (Hons) Computer Science" />
+  </picture>
+</div>
+
 First-Class Computer Science graduate from the **University of East London**, focused on building high-performance systems at the intersection of **FinTech**, **Data Science**, and **DevOps**. My undergraduate dissertation modelled cryptocurrency price movements using machine learning and tweet sentiment analysis (VADER, TextBlob, FLAIR).
 
 - **Current Build:** [Pit Wall](https://github.com/parekhrohan21/fastf1_pitwall) — a Formula 1 telemetry and race strategy dashboard built with Python, Streamlit, FastF1, and Plotly.
@@ -34,6 +52,13 @@ First-Class Computer Science graduate from the **University of East London**, fo
 
 ### Tech Stack
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=parekhrohan21&mode=light" />
+    <img src="https://www.gitskins.com/api/section/metro-stack?username=parekhrohan21&mode=dark" width="100%" alt="Languages as metro lines" />
+  </picture>
+</div>
+
 | Domain | Technologies |
 | :--- | :--- |
 | **Languages** | ![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB) ![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=ED8B00) ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E) ![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=1572B6) |
@@ -44,6 +69,25 @@ First-Class Computer Science graduate from the **University of East London**, fo
 ---
 
 ### Featured Projects
+
+<p align="center">
+  <a href="https://github.com/parekhrohan21/fastf1_pitwall"><img src="https://www.gitskins.com/api/section/metro-card?username=parekhrohan21&i=0&r=fastf1_pitwall&mode=dark" width="49%" alt="Pit Wall F1 telemetry dashboard" /></a>
+  <a href="https://github.com/parekhrohan21/reading_list_tracker"><img src="https://www.gitskins.com/api/section/metro-card?username=parekhrohan21&i=1&r=reading_list_tracker&mode=dark" width="49%" alt="Reading Lists Tracker" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/parekhrohan21/gemini_chatbot"><img src="https://www.gitskins.com/api/section/metro-card?username=parekhrohan21&i=2&r=gemini_chatbot&mode=dark" width="49%" alt="Gemini Chatbot" /></a>
+  <a href="https://github.com/parekhrohan21/coffee_contracts_fo"><img src="https://www.gitskins.com/api/section/metro-card?username=parekhrohan21&i=3&r=coffee_contracts_fo&mode=dark" width="49%" alt="Coffee Futures Option Pricing" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/parekhrohan21/wells-fargo-task-2"><img src="https://www.gitskins.com/api/section/metro-card?username=parekhrohan21&i=4&r=wells-fargo-task-2&mode=dark" width="49%" alt="Wells Fargo Financial Counselor API" /></a>
+  <a href="https://github.com/parekhrohan21/ml_analysis"><img src="https://www.gitskins.com/api/section/metro-card?username=parekhrohan21&i=5&r=ml_analysis&mode=dark" width="49%" alt="ML Analysis" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/parekhrohan21/elebyteproj"><img src="https://www.gitskins.com/api/section/metro-card?username=parekhrohan21&i=6&r=elebyteproj&mode=dark" width="49%" alt="Elebyte" /></a>
+</p>
 
 | Project | Overview | Stack |
 | :--- | :--- | :--- |
@@ -58,6 +102,13 @@ First-Class Computer Science graduate from the **University of East London**, fo
 ---
 
 ### GitHub Analytics
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=parekhrohan21&mode=light" />
+    <img src="https://www.gitskins.com/api/section/metro-log?username=parekhrohan21&mode=dark" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+  </picture>
+</div>
 
 <div align="center">
   <a href="https://github.com/parekhrohan21">
@@ -84,4 +135,6 @@ First-Class Computer Science graduate from the **University of East London**, fo
 
 <div align="center">
   <sub>Open to FinTech, Software Engineering, and Data Science opportunities — feel free to reach out via <a href="mailto:parekhrohan21@gmail.com">email</a> or visit <a href="https://rohanparekh.uk">rohanparekh.uk</a>.</sub>
+  <br />
+  <sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
 </div>
